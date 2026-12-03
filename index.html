@@ -8,21 +8,45 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-  html, body { height: 100%; margin: 0; }
+  html, body { min-height: 100%; margin: 0; }
   body {
+    min-height: 100vh;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    background: linear-gradient(160deg, #3a3d42, #1f2124);
+    padding: 3rem 1.25rem;
+    box-sizing: border-box;
+    background: linear-gradient(160deg, #3a3d42, #1f2124) fixed;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     color: #f2f2f2; text-align: center;
   }
-  img { width: min(40vw, 220px); height: auto; border-radius: 0px; margin-bottom: 1.5rem; }
+  img { width: min(40vw, 220px); height: auto; border-radius: 12px; margin-bottom: 1.5rem; }
   h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 800; letter-spacing: 0.02em; }
-  p { margin: 0.5rem 0 0; font-size: clamp(1rem, 2.5vw, 1.4rem); font-weight: 400; color: #c8c8c8; }
+  p.by { margin: 0.5rem 0 0; font-size: clamp(1rem, 2.5vw, 1.4rem); font-weight: 400; color: #c8c8c8; }
+  .cards {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+    width: 100%; max-width: 60rem; margin-top: 3rem;
+  }
+  .card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px;
+    padding: 1.5rem 1.25rem;
+    display: flex; align-items: center; justify-content: center;
+    line-height: 1.5; font-size: 1rem; color: #e6e6e6;
+  }
+  .card a { color: #ff7a1a; text-decoration: none; font-weight: 600; word-break: break-word; }
+  .card a:hover { text-decoration: underline; }
+  @media (max-width: 700px) { .cards { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
   <img src="logo.jpg" alt="GoForge Design logo">
   <h1>GoForge Design</h1>
-  <p>by Flynn Stewart</p>
+  <p class="by">by Flynn Stewart</p>
+
+  <div class="cards">
+    <div class="card">100% Perth-Based Design, Manufacturing, and Fabrication</div>
+    <div class="card">150+ Happy Clients And Over 400 Products Designed</div>
+    <div class="card">Contact us at&nbsp;<a href="mailto:enquiries@goforge.design">enquiries@goforge.design</a></div>
+  </div>
 </body>
 </html>
