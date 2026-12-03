@@ -14,7 +14,7 @@
     display: flex; flex-direction: column; align-items: center; justify-content: center;
     padding: 3rem 1.25rem;
     box-sizing: border-box;
-    background: linear-gradient(160deg, #3a3d42, #1f2124) fixed;
+    background: #1A1A1A;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     color: #f2f2f2; text-align: center;
   }
@@ -26,14 +26,18 @@
     width: 100%; max-width: 60rem; margin-top: 3rem;
   }
   .card {
-    background: rgba(255,255,255,0.06);
+    background: rgba(255,255,255,0.05);
     border: 1px solid rgba(255,255,255,0.12);
     border-radius: 12px;
     padding: 1.5rem 1.25rem;
-    display: flex; align-items: center; justify-content: center;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 0.35rem;
     line-height: 1.5; font-size: 1rem; color: #e6e6e6;
   }
-  .card a { color: #ff7a1a; text-decoration: none; font-weight: 600; word-break: break-word; }
+  .card a {
+    color: #ff7a1a; text-decoration: none; font-weight: 600;
+    font-size: 0.95rem; white-space: nowrap;
+  }
   .card a:hover { text-decoration: underline; }
   @media (max-width: 700px) { .cards { grid-template-columns: 1fr; } }
 </style>
@@ -44,9 +48,9 @@
   <p class="by">by Flynn Stewart</p>
 
   <div class="cards">
-    <div class="card">100% Perth-Based Design, Manufacturing, and Fabrication</div>
-    <div class="card">150+ Happy Clients And Over 400 Products Designed</div>
-    <div class="card">Contact us at&nbsp;<a href="mailto:enquiries@goforge.design">enquiries@goforge.design</a></div>
+    <div class="card"><span>100% Perth-Based Design, Manufacturing, and Fabrication</span></div>
+    <div class="card"><span>150+ Happy Clients And Over 400 Products Designed</span></div>
+    <div class="card"><span>Contact us at</span><a href="mailto:enquiries@goforge.design">enquiries@goforge.design</a></div>
   </div>
 </body>
 </html>
